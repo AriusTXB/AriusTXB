@@ -16,7 +16,7 @@
 ---
 
 ### 🎓 Currently
-- 🏛️ **BSc Artificial Intelligence** @ VNU-UET (GPA: 3.66/4.0, Expected 2026)
+- 🏛️ **BSc Artificial Intelligence** @ VNU-UET (GPA: 3.67/4.0, Expected 2026)
 - 🔬 **Undergraduate Research Assistant** @ NDE Lab (NAFOSTED funded) — Focus: **PINNs** for ultrasonic wave propagation.
 - 🧠 **AI Researcher** @ Institute for Artificial Intelligence — Focus: Neural algorithm learning.
 
