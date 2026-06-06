@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3498db,50:8e44ad,100:2980b9&height=200&section=header&text=Tran%20Xuan%20Bao&fontSize=45&fontColor=ffffff&animation=twinkling&desc=AI%20%C3%97%20Physics%20%C3%97%20Economics&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3498db,50:8e44ad,100:2980b9&height=200&section=header&text=Tran%20Xuan%20Bao&fontSize=45&fontColor=ffffff&animation=twinkling&desc=AI%20%C3%97%20Physics&descSize=20" />
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=3498DB&center=true&vCenter=true&width=600&lines=Physics-Informed+Machine+Learning;Flow+Matching;Recursive+Reasoning)](https://git.io/typing-svg)
 
