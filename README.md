@@ -22,6 +22,7 @@ gradients not converging is personally offensive to me.
 ## Now
 
 - **AI Research Engineer** — Viettel AI Center, Hanoi (Apr 2026 – present).
+
   Autonomous knowledge-graph discovery for agents: building structure an agent can
   actually plan over, without a human drawing the schema first. Separately, low-NFE
   distillation for flow-matching TTS — progressive distillation, reflow, Heun-solver
@@ -29,6 +30,7 @@ gradients not converging is personally offensive to me.
   and the gradient instabilities that stop them training.
 - **Research Assistant** — Institute of Artificial
   Intelligence, VNU-UET (Sep 2025 – present).
+
   Flow language models, diffusion reasoning, transport theory on the categorical data
   manifold. Getting recursive-reasoning architectures (Deep Thinking, HRM, TRM) to
   generalize.
@@ -36,28 +38,33 @@ gradients not converging is personally offensive to me.
 ## Selected work
 
 **On Flow Language Models: deterministic paths and latent geometry.**
+
 Word vector space has analogical arithmetic — king − male + female. The simplex doesn't.
 So invert the flow numerically and check whether the *initial noise* does, and whether
 Wasserstein distance between noises tracks semantic distance.
 
 **An Attempt to Control the Flow of Language** (undergraduate thesis, A+).
+
 Flow language models spend the same step size on easy and hard phases. Tokens are
 one-hot, so sequence entropy is cheap to compute — use it to adapt step size during
 training.
 
 **Knowing when to slow down: a free signal for adaptive-order neural PDE integration.**
+
 Diffusion-based PDE solvers pay for the expensive correction on every step, including
 the steps that never needed it. The change in the solver's own predicted vector field
 between consecutive steps is already computed; when it falls below its recent trend,
 skip the correction.
 
 **ZipCon-PD: progressive distillation for TTS.**
+
 16-step ZipVoice down to 4 NFE via consistency flow matching — self-consistency and
 velocity consistency losses, with the teacher as an EMA copy of the student updated
 per batch, avoiding ZVD's chain of intermediate distillation stages.
 
-**Deep learning analysis of ultrasonic guided waves in bone.** (NDE Lab, NAFOSTED,
-Jan 2024 – Feb 2026.) Bone is poroelastic; single-phase wave models miss how guided
+**Deep learning analysis of ultrasonic guided waves in bone.** 
+
+(NDE Lab, NAFOSTED, Jan 2024 – Feb 2026.) Bone is poroelastic; single-phase wave models miss how guided
 waves actually travel through it. Biot's equations embedded directly in a PINN loss,
 so the ill-posed inverse — measured wave to hidden material parameters — is solvable
 without ground-truth labels.
