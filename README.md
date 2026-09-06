@@ -1,7 +1,9 @@
 # Tran Xuan Bao
 
 BSc Artificial Intelligence, VNU University of Engineering and Technology (2026).
-Bao.X.Tran.Work@gmail.com · [LinkedIn](https://linkedin.com/in/baotran211/) · [GitHub](https://github.com/AriusTXB)
+Bao.X.Tran.Work@gmail.com 
+
+· [LinkedIn](https://linkedin.com/in/baotran211/) · [GitHub](https://github.com/AriusTXB)
 
 A trained model has written something down. Almost never in coordinates we can read.
 
