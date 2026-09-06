@@ -1,15 +1,12 @@
 # Tran Xuan Bao
 
 BSc Artificial Intelligence, VNU University of Engineering and Technology (2026).
-Bao.X.Tran.Work@gmail.com 
 
-· [LinkedIn](https://linkedin.com/in/baotran211/) · [GitHub](https://github.com/AriusTXB)
+Bao.X.Tran.Work@gmail.com · [LinkedIn](https://linkedin.com/in/baotran211/) · [GitHub](https://github.com/AriusTXB)
 
 A trained model has written something down. Almost never in coordinates we can read.
 
-That's the thing I keep circling. Fit a distribution and you have compressed it, so the
-representation is a claim about the structure of the data — and yet we mostly evaluate
-it by asking whether it scores well, which tells us nothing about what it stored. I want
+That's the thing I keep circling. I want
 to know what's provably in there. Not what a probe can be trained to see; what the model
 actually encodes, and in what geometry.
 
