@@ -1,64 +1,80 @@
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3498db,50:8e44ad,100:2980b9&height=200&section=header&text=Tran%20Xuan%20Bao&fontSize=45&fontColor=ffffff&animation=twinkling&desc=AI%20%C3%97%20Physics&descSize=20" />
+# Tran Xuan Bao
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=3498DB&center=true&vCenter=true&width=600&lines=Physics-Informed+Machine+Learning;Flow+Matching;Recursive+Reasoning)](https://git.io/typing-svg)
+BSc Artificial Intelligence, VNU University of Engineering and Technology (2026).
+Bao.X.Tran.Work@gmail.com · [LinkedIn](https://linkedin.com/in/baotran211/) · [GitHub](https://github.com/AriusTXB)
 
-<a href="mailto:Bao.X.Tran.Work@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://linkedin.com/in/baotran211/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://scholar.google.com/"><img src="https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar"/></a>
-<img src="https://komarev.com/ghpvc/?username=AriusTXB&style=for-the-badge&color=3498db" alt="Profile views"/>
+A trained model has written something down. Almost never in coordinates we can read.
 
+That's the thing I keep circling. Fit a distribution and you have compressed it, so the
+representation is a claim about the structure of the data — and yet we mostly evaluate
+it by asking whether it scores well, which tells us nothing about what it stored. I want
+to know what's provably in there. Not what a probe can be trained to see; what the model
+actually encodes, and in what geometry.
 
-*"Computational results are believed by no one except for the person who wrote the code. Experimental results are believed by everyone, except for the person who ran the experiment."*
-</div>
+The second question is the same one pointed outward. We now have cheap generative
+surrogates for physics and chemistry, which is useful and slightly beside the point. The
+interesting version is whether a model can hand back a law nobody put into it — whether
+the compression can run in the direction of new physics rather than faster simulation of
+old physics.
+
+Most of what I build is in service of one of those two. Some of it is just because
+gradients not converging is personally offensive to me.
+
+## Now
+
+- **AI Research Engineer** — Viettel AI Center, Hanoi (Apr 2026 – present).
+  Autonomous knowledge-graph discovery for agents: building structure an agent can
+  actually plan over, without a human drawing the schema first. Separately, low-NFE
+  distillation for flow-matching TTS — progressive distillation, reflow, Heun-solver
+  acceleration, real-time voice cloning in 4 steps — plus Zipformer training pipelines
+  and the gradient instabilities that stop them training.
+- **Research Assistant** — Institute of Artificial
+  Intelligence, VNU-UET (Sep 2025 – present).
+  Flow language models, diffusion reasoning, transport theory on the categorical data
+  manifold. Getting recursive-reasoning architectures (Deep Thinking, HRM, TRM) to
+  generalize.
+
+## Selected work
+
+**On Flow Language Models: deterministic paths and latent geometry.**
+Word vector space has analogical arithmetic — king − male + female. The simplex doesn't.
+So invert the flow numerically and check whether the *initial noise* does, and whether
+Wasserstein distance between noises tracks semantic distance.
+
+**An Attempt to Control the Flow of Language** (undergraduate thesis, A+).
+Flow language models spend the same step size on easy and hard phases. Tokens are
+one-hot, so sequence entropy is cheap to compute — use it to adapt step size during
+training.
+
+**Knowing when to slow down: a free signal for adaptive-order neural PDE integration.**
+Diffusion-based PDE solvers pay for the expensive correction on every step, including
+the steps that never needed it. The change in the solver's own predicted vector field
+between consecutive steps is already computed; when it falls below its recent trend,
+skip the correction.
+
+**ZipCon-PD: progressive distillation for TTS.**
+16-step ZipVoice down to 4 NFE via consistency flow matching — self-consistency and
+velocity consistency losses, with the teacher as an EMA copy of the student updated
+per batch, avoiding ZVD's chain of intermediate distillation stages.
+
+**Deep learning analysis of ultrasonic guided waves in bone.** (NDE Lab, NAFOSTED,
+Jan 2024 – Feb 2026.) Bone is poroelastic; single-phase wave models miss how guided
+waves actually travel through it. Biot's equations embedded directly in a PINN loss,
+so the ill-posed inverse — measured wave to hidden material parameters — is solvable
+without ground-truth labels.
+
+## Publication
+
+*Ultrasonic material characterization using physics-informed deep learning.*
+International Conference on Optimization, Modeling, Simulation and Analytics
+(COMOSA), 2025.
+
+## Tools
+
+Python, PyTorch, NumPy. Docker, FastAPI, Git, Linux.
 
 ---
 
-### 🎓 Currently
-- 🏛️ **BSc Artificial Intelligence** @ VNU-UET (GPA: 3.69/4.0)
-- 🔬 **Undergraduate Research Assistant** @ NDE Lab (NAFOSTED funded) — Focus: **PINNs** for ultrasonic wave propagation.
-- 🧠 **AI Researcher** @ Institute for Artificial Intelligence — Focus: Neural algorithm learning.
-
----
-
-### 🔬 Research Interests
-<p align="left">
-<img src="https://img.shields.io/badge/⚛️_Physics--Informed_AI-3498db?style=for-the-badge&labelColor=2980b9" alt="Physics"/>
-<img src="https://img.shields.io/badge/🧑🏻‍🏫_Recursive_Reasoning-9b59b6?style=for-the-badge&labelColor=8e44ad" alt="Reason"/>
-<img src="https://img.shields.io/badge/🌊_Condinational_Flow_Match-27ae60?style=for-the-badge&labelColor=1e8449" alt="Flow"/>
-</p>
-
----
-
-### 🛠️ Tech Stack
-| Category | Tools |
-| :--- | :--- |
-| **AI & Computing** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/Numpy-013243?style=flat-square&logo=numpy&logoColor=white) |
-| **MLOps & Dev** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-
----
-
-### 🚀 Featured Projects
-*   **AInvest** | `FastAPI` `FinBERT` `DeepSeek` `RAG`  
-    *Automated Equity Research platform integrating LLMs with financial sentiment analysis.*
-*   **Hearo** | `Voice AI` `Faster-Whisper` `spaCy`  
-    *🥉 3rd Place CAMPATHON 2025. Smart meeting assistant for automated summarization.*
-*   **Bone PINNs** | `Physics-Informed ML` `Biot's Theory`  
-    *Solving inverse problems in ultrasonic material characterization.*
-
----
-
-### 📚 Publications & Awards
-- 📝 **Publication:** *Ultrasonic material characterization using physics-informed deep learning* - **COMOSA 2025**
-- 🏆 **3rd Place**, CAMPATHON 2025: The Flow of Technology
-- 🎓 **VNU-UET Excellence Scholarship** (2024-2025, 2025-2026)
-
----
-
-<div align="center">
-  <br />
-    📧 <b>Bao.X.Tran.Work@gmail.com</b> | 🔗 <b>linkedin.com/in/baotran211/</b>
-  <br />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3498db,50:8e44ad,100:2980b9&height=100&section=footer" />
-</div>
-```
+> *Computational results are believed by no one except for the person who wrote the
+> code. Experimental results are believed by everyone, except for the person who ran
+> the experiment.*
